@@ -1,11 +1,11 @@
 {
   "basics": {
     "name": "AHM Zafir Hasan",
-    "title": "Junior Software Engineer · .NET 9 & Full-Stack Specialist",
+    "title": "Software Developer & Technical Support Specialist · .NET, C#, SQL Server",
     "location": "Dhaka, Bangladesh",
     "email": "ahmzafirhasan@gmail.com",
     "phone": "+880 1747 544 273",
-    "summary": "Passionate and analytical aspiring Software Developer focused on building reliable, scalable, and user-centric software solutions. Developing expertise in full-stack .NET development, RESTful APIs, database engineering, and modern frontend technologies through the IsDB-BISEW IT Scholarship Programme. Driven by continuous learning, emerging technologies, and solving real-world problems through software engineering, with a strong commitment to professional growth and meaningful contributions to technology-driven teams.",
+    "summary": "Lifelong technology enthusiast who grew up building PCs, diagnosing hardware components, and troubleshooting systems—turning a childhood passion into a formal software engineering career through the IsDB-BISEW IT Scholarship Programme (2026, 788-hour Diploma in C#, ASP.NET Core, SQL Server, Angular & React). Combining hands-on hardware/system diagnostics with prior industry experience at Headless Technologies and Agroshift Technologies, ready to contribute full-stack development, SQL database operations, hardware-to-software troubleshooting, and AI-assisted engineering workflows.",
     "avatar": "/profile.png",
     "resumeUrl": "/resume.pdf",
     "profiles": [
@@ -19,10 +19,10 @@
     { "category": "Databases & ORM", "items": ["Microsoft SQL Server (T-SQL)", "Stored Procedures & TVPs", "Entity Framework Core (Code/DB-First)", "EF6", "ADO.NET", "MongoDB", "Mongoose", "3NF Normalization"] },
     { "category": "Frontend Development", "items": ["React 19 / 18", "TypeScript", "JavaScript (ES6+)", "Angular (Standalone)", "HTML5", "CSS3", "Bootstrap 5", "Vite", "Axios", "EJS"] },
     { "category": "Architecture & Security", "items": ["3-Tier Architecture", "Master-Detail Relational Architecture", "Repository Pattern", "Factory Pattern", "DTOs", "JWT Bearer Auth", "OWIN OAuth 2.0", "bcrypt Hashing", "CORS"] },
-    { "category": "AI & Agentic Systems", "items": ["Agentic AI Workflows", "LLM Orchestration & Prompting", "Multi-Agent Handling", "AI-Assisted Development"] },
-    { "category": "Hardware & Systems Engineering", "items": ["Laptop & Desktop Diagnostics", "Component-Level Repair", "Custom PC Architecture", "Thermal Repasting & Cooling", "BIOS/UEFI Firmware Recovery", "Hardware Benchmarking"] },
+    { "category": "AI & Agentic Systems", "items": ["Daily AI Coding Agents", "Agentic AI Workflows", "LLM Orchestration & Prompting", "AI-Assisted Debugging & Documentation"] },
+    { "category": "Hardware & Systems Engineering", "items": ["PC Hardware Assembly & Diagnostics", "Laptop & Desktop Troubleshooting", "Component-Level Repair", "Thermal Repasting & Cooling", "BIOS/UEFI Firmware Recovery", "Hardware Stress Testing"] },
     { "category": "Academic ICT Instruction", "items": ["NCTB HSC ICT Curriculum", "C Programming Instruction", "Relational Database (SQL) Logic", "Digital Logic Gates & Boolean Algebra", "Web Design Foundations", "Practical Lab Mentorship"] },
-    { "category": "Tools & Platforms", "items": ["Visual Studio 2022", "VS Code", "SQL Server Management Studio (SSMS)", "Git", "GitHub (Branching, PRs)", "Postman (API Testing)", "Swagger/OpenAPI", "SAP Crystal Reports", "Azure"] }
+    { "category": "Support, QA & Platforms", "items": ["Application Debugging & Root-Cause Troubleshooting", "Software Installation & Configuration", "Unit Testing", "Postman (API Testing)", "Swagger/OpenAPI", "Git & GitHub (Branching, PRs)", "SAP Crystal Reports", "Technical Documentation", "Azure"] }
   ],
   "experience": [
     {
@@ -37,18 +37,26 @@
       ]
     },
     {
-      "company": "Marico Bangladesh Limited",
-      "role": "Management Trainee Officer",
-      "period": "2021 – 2022",
+      "company": "Headless Technologies Limited, Dhaka",
+      "role": "Technical Solutions Associate",
+      "period": "Jan 2024 – Dec 2025",
       "highlights": [
-        "Analyzed business KPIs, regional market trends, and product performance data across regional distribution networks.",
-        "Collaborated with cross-functional commercial teams to evaluate structured market research and present actionable insights."
+        "Performed system testing, software debugging, and component-level hardware diagnostics across integrated hardware-software environments.",
+        "Handled software installation, configuration, and root-cause troubleshooting while maintaining clear technical documentation and incident records."
+      ]
+    },
+    {
+      "company": "Agroshift Technologies Ltd., Dhaka",
+      "role": "Business Systems & Operations Associate",
+      "period": "Jan 2022 – Dec 2023",
+      "highlights": [
+        "Executed hardware installation, system setup, and technical troubleshooting alongside documenting business workflows and analyzing operational data."
       ]
     },
     {
       "company": "Academic Mentorship & Independent Tech Services, Dhaka",
       "role": "HSC ICT Instructor & Hardware Systems Specialist",
-      "period": "Academic & Hardware Track",
+      "period": "2015 – 2019",
       "highlights": [
         "Instructed college students in the national NCTB HSC ICT curriculum across multiple academic sessions (C programming syntax, relational SQL database structures, Boolean algebra & digital gates, and web design foundations).",
         "Diagnosed, repaired, upgraded, and maintained desktop computers and laptop workstations at component levels, drawing on lifelong hardware expertise developed through PC gaming and extensive system builds.",
