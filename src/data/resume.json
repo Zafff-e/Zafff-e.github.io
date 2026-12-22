@@ -5,7 +5,7 @@
     "location": "Dhaka, Bangladesh",
     "email": "ahmzafirhasan@gmail.com",
     "phone": "+880 1747 544 273",
-    "summary": "Lifelong technology enthusiast who grew up building PCs, diagnosing hardware components, and troubleshooting systems—turning a childhood passion into a formal software engineering career through the IsDB-BISEW IT Scholarship Programme (2026, 788-hour Diploma in C#, ASP.NET Core, SQL Server, Angular & React). Combining hands-on hardware/system diagnostics with prior industry experience at Headless Technologies and Agroshift Technologies, ready to contribute full-stack development, SQL database operations, hardware-to-software troubleshooting, and AI-assisted engineering workflows.",
+    "summary": "Lifelong technology enthusiast who grew up building PCs, diagnosing hardware components, and troubleshooting systems—turning a childhood passion into a formal software engineering career through the IsDB-BISEW IT Scholarship Programme (2026, 788-hour Diploma in Cross Platform Apps using ASP.NET, Angular & React). Combining hands-on hardware/system diagnostics with prior industry experience at Headless Technologies and Agroshift Technologies, ready to contribute full-stack development, SQL database operations, hardware-to-software troubleshooting, and AI-assisted engineering workflows.",
     "avatar": "/profile.png",
     "resumeUrl": "/resume.pdf",
     "profiles": [
@@ -27,12 +27,12 @@
   "experience": [
     {
       "company": "IsDB-BISEW IT Scholarship Programme | Star Computer Systems Limited",
-      "role": "Enterprise Systems Analysis & Design with C# .NET (WADA / ESAD-CS)",
-      "period": "Jan 2026 – Oct 2026",
-      "traineeId": "1294926 (Round 70)",
+      "role": "Trainee Developer (Cross-Platform Apps using ASP.NET)",
+      "period": "Jan 2026 – Nov 2026",
+      "traineeId": "1294926 (Batch CS/SCSL-A/70/01)",
       "highlights": [
-        "Completed an intensive, full-time 9-month professional software engineering curriculum (Trainee ID: 1294926, Round 70), dedicating 1,000+ hours to enterprise software development.",
-        "Built and deployed 8+ full-stack and multi-tier applications across desktop, web, and cloud-ready architectures utilizing C#, ASP.NET Core (.NET 9), EF Core, SQL Server, React 19, and Angular.",
+        "Completed the 788-hour IsDB-BISEW Diploma in Cross Platform Apps using ASP.NET, Angular & React (Batch: CS/SCSL-A/70/01, Trainee ID: 1294926, Round 70; certificate issued 10 December 2026).",
+        "Built and deployed 8+ full-stack and multi-tier applications across desktop, web, and mobile architectures utilizing C#, ASP.NET Core (.NET 9/8), EF Core, SQL Server, React 19, Angular, Node.js/Express, and Blazor/MAUI.",
         "Served as backend and database lead on the capstone Skill-Commerce hyperlocal skilled-worker marketplace platform."
       ]
     },
@@ -67,9 +67,9 @@
   "education": [
     {
       "school": "IsDB-BISEW IT Scholarship Programme (SCSL)",
-      "degree": "Professional Diploma in Enterprise Systems Development (C# .NET)",
-      "period": "2026",
-      "highlights": ["Comprehensive enterprise curriculum covering C# OOP, SQL Server & T-SQL, ASP.NET Core (.NET 9), EF Core, React 19, Angular, and RESTful APIs."]
+      "degree": "IsDB-BISEW Diploma in Cross Platform Apps using ASP.NET, Angular & React",
+      "period": "Jan 2026 – Nov 2026",
+      "highlights": ["788-hour face-to-face diploma (Batch: CS/SCSL-A/70/01, Trainee ID: 1294926, issued 10 Dec 2026) covering MS SQL Server, C# & .NET, HTML5/CSS3/JS/jQuery/Node.js/Express, XML/ADO.NET/Reporting, ASP.NET MVC 5, EF6, Web API, ASP.NET Core, EF Core, Angular, React, Blazor & MAUI, and Final Capstone Project."]
     },
     {
       "school": "University of Dhaka",
@@ -79,9 +79,15 @@
     },
     {
       "school": "Cantonment Public School & College, Rangpur",
-      "degree": "Higher Secondary Certificate (HSC)",
+      "degree": "Higher Secondary Certificate (HSC) — Humanities",
       "period": "2011 – 2013",
-      "highlights": ["Completed secondary education in Science with focused coursework in Mathematics, Physics, and Chemistry."]
+      "highlights": ["Completed HSC in Humanities with Computer Studies as 4th Subject (Economics, Civics, Computer Studies)."]
+    },
+    {
+      "school": "Rangpur Zilla School, Rangpur",
+      "degree": "Secondary School Certificate (SSC) — Science",
+      "period": "2011",
+      "highlights": ["Completed secondary education in Science (Mathematics, Physics, Chemistry, Biology)."]
     }
   ],
   "projects": [
@@ -89,13 +95,13 @@
       "name": "Candela — HSC Physics & Math Mobile App",
       "tag": "10K+ Play Store Installs",
       "status": "Production Live",
-      "tech": ["Flutter", "Dart", "PostgreSQL", "Google Play Store", "Mobile Architecture"],
-      "description": "Educational mobile application published on Google Play with 10,000+ active downloads and 4.6★ rating across 570+ reviews, delivering structured study guides for HSC Physics and Mathematics.",
+      "tech": ["Flutter", "Dart", "Firebase", "Riverpod", "Google Play Store", "Mobile Architecture"],
+      "description": "Educational mobile application and admin panel published on Google Play with 10,000+ active downloads and 4.6★ rating across 570+ reviews, delivering structured study guides for HSC Physics, Chemistry, and Mathematics.",
       "url": "https://play.google.com/store/apps/details?id=com.polin.kawser.candela&hl=en",
       "highlights": [
-        "Co-developed a high-impact mobile education application published on the Google Play Store, achieving 10,000+ active installs and a 4.6★ rating across 570+ student reviews.",
-        "Engineered fluid, state-managed mobile UI screens using Flutter & Dart, structured offline formula indexation, and optimized navigation workflows.",
-        "Leveraged PostgreSQL for structured relational persistence of academic modules and chapter-by-chapter curriculum resources."
+        "Co-developed a high-impact mobile education application & content management console published on the Google Play Store, achieving 10,000+ active installs and a 4.6★ rating across 570+ student reviews.",
+        "Engineered fluid, state-managed mobile UI screens using Flutter, Dart, and Riverpod with LaTeX/TeX math rendering (flutter_tex) and optimized navigation workflows.",
+        "Integrated Firebase Realtime Database, Firebase Auth, and Firebase Storage for structured cloud persistence and content management across academic chapters."
       ]
     },
     {
@@ -104,7 +110,7 @@
       "status": "Completed",
       "tech": ["C#", "ASP.NET Core (.NET 9)", "EF Core", "SQL Server", "React 19", "Angular", "TypeScript", "Vite"],
       "description": "High-throughput RESTful Web API with single-controller CRUD routing, normalized Category-Product-Brand relations, and dual React 19 and Angular SPA clients.",
-      "url": "https://github.com/Zafff-e/AspNetCore-ProductCatalog-MVC",
+      "url": "https://github.com/Zafff-e/ProductCatalog-React-AspNetCore9-SPA",
       "highlights": [
         "Architected a high-throughput RESTful Web API with single-controller CRUD routing, normalized database relations (Category-Product-Brand), and automated database seeding (EnsureCreated()).",
         "Engineered dual Single Page Application clients: an Angular client supporting dynamic brand row insertions with cascading deletes, and a React 19 client featuring dual Table and Card/Grid view modes with instant search and category filtering.",
@@ -117,7 +123,7 @@
       "status": "Completed",
       "tech": ["Node.js", "Express.js", "MongoDB", "WebSockets", "QRCode", "bcrypt", "EJS"],
       "description": "Hardware e-commerce platform featuring duplex real-time inventory updates via WebSockets, automated email notifications, and dynamic QR Code generation.",
-      "url": "https://github.com/Zafff-e",
+      "url": "https://github.com/Zafff-e/TechNova-RealTime-Hardware-Ecommerce",
       "highlights": [
         "Developed a full-stack e-commerce hardware store featuring product catalog navigation, shopping cart sessions, dynamic checkout, and order status tracking.",
         "Integrated bi-directional real-time communication via WebSockets (ws) to push live inventory levels and immediate order updates without client polling.",
@@ -143,7 +149,7 @@
       "status": "Completed",
       "tech": ["C#", "ASP.NET Core", "SQL Server", "Angular", "REST APIs", "Agile/Git"],
       "description": "Hyperlocal service marketplace platform connecting clients with skilled technicians; served as backend and database lead designing booking orchestration APIs.",
-      "url": "https://github.com/Zafff-e",
+      "url": "https://github.com/Zafff-e/Skill-Commerce-Marketplace-Platform",
       "highlights": [
         "Served as backend and database lead on team capstone designing RESTful API architecture for customer bookings, provider scheduling, and profile management.",
         "Designed 15+ normalized REST API endpoints and data contracts for booking lifecycles and service provider verification.",

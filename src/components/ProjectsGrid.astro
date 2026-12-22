@@ -23,13 +23,13 @@ const projects: Project[] = [
     title: 'Candela — HSC Physics & Math Mobile App',
     role: 'Co-Developer / Contributor',
     shortDescription: 'Production Android learning app with 10,000+ active users & 4.6★ rating',
-    description: 'High-impact mobile education application live on Google Play Store providing structured formulas, study guides, and solutions for HSC Physics and Mathematics students across Bangladesh.',
+    description: 'High-impact mobile education application and admin panel live on Google Play Store providing structured formulas, study guides, and diagnostic tests for HSC Physics, Chemistry, and Mathematics students across Bangladesh.',
     highlights: [
       'Published on Google Play Store with 10,000+ active installs and a 4.6★ rating across 570+ student reviews.',
-      'Engineered fluid, state-managed mobile UI screens using Flutter & Dart with offline formula caching and syllabus indexation.',
-      'Designed structured PostgreSQL data persistence for academic chapters, equations, and solutions.'
+      'Engineered fluid, state-managed mobile UI screens using Flutter, Dart, and Riverpod with real-time LaTeX/TeX math rendering (flutter_tex).',
+      'Integrated Firebase Realtime Database, Firebase Auth, and Firebase Storage for structured cloud content management.'
     ],
-    tags: ['Flutter', 'Dart', 'PostgreSQL', 'Android', 'Google Play Store', 'Mobile App'],
+    tags: ['Flutter', 'Dart', 'Firebase', 'Riverpod', 'Google Play Store', 'Mobile App'],
     githubUrl: 'https://github.com/Zafff-e/Candela-An-Online-Learning-Platform-App-Hsc-Physics-Chamestry-',
     liveUrl: 'https://play.google.com/store/apps/details?id=com.polin.kawser.candela&hl=en',
   },
@@ -68,21 +68,22 @@ const projects: Project[] = [
     githubUrl: 'https://github.com/Zafff-e/TechNova-RealTime-Hardware-Ecommerce',
   },
   {
-    id: 'employee-master-detail',
+    id: 'stored-proc-tvp',
     category: 'dotnet',
-    categoryLabel: 'ASP.NET & C#',
-    badge: 'Enterprise Architecture',
-    title: 'Employee Master-Details Enterprise Management',
+    categoryLabel: 'ASP.NET & SQL',
+    badge: 'Stored Procs & TVPs',
+    title: 'ASP.NET Core 9 Database-First CRUD (Stored Procedures & TVPs)',
     role: 'Full-Stack Developer',
-    shortDescription: 'ASP.NET Core Web API & React 18/TypeScript with Wipe & Re-insert pattern',
-    description: 'Master-detail enterprise system resolving multipart payload constraints by combining binary image streams with client-serialized JSON strings (EXperiencesString). Features Wipe & Re-insert pattern and memory-safe React hooks.',
+    shortDescription: 'Database-First Master-Detail CRUD using SQL Server Stored Procedures & TVPs',
+    description: 'ASP.NET Core 9 MVC Database-First master-detail CRUD application powered by SQL Server Stored Procedures, Table-Valued Parameters (TVP), EF Core, image uploads, pagination, aggregations, and 9 xUnit tests.',
     highlights: [
-      'Engineered master-detail persistence resolving complex multipart HTTP payloads combining binary image streams with client-serialized JSON strings.',
-      'Designed transactional Wipe & Re-insert pattern in HTTP PUT endpoint to synchronize dynamic child collections without orphaned database records.',
-      'Implemented memory-safe frontend state management with crypto.randomUUID() for stable virtual DOM keys and URL.revokeObjectURL() to eliminate leaks.'
+      'Engineered master-detail persistence via SQL Server Stored Procedures and Table-Valued Parameters (TVPs).',
+      'Built pagination, aggregations, secure image upload handling, and a suite of 9 passing xUnit tests.',
+      'Published an interactive online study guide via GitHub Pages covering the complete 17-step build manual.'
     ],
-    tags: ['ASP.NET Core', 'EF Core', 'SQL Server', 'React 18', 'TypeScript', 'Vite', 'Bootstrap 5'],
+    tags: ['ASP.NET Core 9', 'EF Core', 'SQL Server', 'Stored Procedures', 'TVP', 'xUnit'],
     githubUrl: 'https://github.com/Zafff-e/AspNetCore-DatabaseFirst-StoredProcedure-CRUD',
+    liveUrl: 'https://zafff-e.github.io/AspNetCore-DatabaseFirst-StoredProcedure-CRUD/',
   },
   {
     id: 'booking-capstone',
@@ -119,21 +120,21 @@ const projects: Project[] = [
     githubUrl: 'https://github.com/Zafff-e/-Power-Plant-Operations-Reporting-Database.',
   },
   {
-    id: 'mvc5-codefirst',
+    id: 'angular-inventory',
     category: 'dotnet',
-    categoryLabel: 'ASP.NET & C#',
-    badge: 'Transactional Data Platform',
-    title: 'MVC5 Code-First Enterprise CRUD System',
+    categoryLabel: 'Angular & .NET 9',
+    badge: '22 xUnit Tests Passed',
+    title: 'Full-Stack Inventory Management System (Angular 19 & .NET 9)',
     role: 'Full-Stack Developer',
-    shortDescription: 'Master-detail data platform with Code-First migrations and referential integrity',
-    description: 'Full-featured enterprise master-detail data platform with Code-First migrations, referential integrity, and responsive management interfaces for structured inventory and order fulfillment.',
+    shortDescription: 'Standalone Angular 19 client & ASP.NET Core 9 Web API with EF Core',
+    description: 'Full-stack master-detail inventory management platform pairing an Angular 19 (Standalone Components) & TypeScript 5 frontend with an ASP.NET Core 9 Web API, EF Core 9, SQL Server, and 22 automated xUnit tests.',
     highlights: [
-      'Designed fluent API relationships, composite foreign keys, and validation data annotations.',
-      'Built responsive management interfaces with client-side jQuery validation and server-side verification.',
-      'Configured automated database seeding and migration rollback scripts.'
+      'Built standalone Angular 19 components with reactive forms, AuthGuard, HTTP interceptors, and GUID image upload previews.',
+      'Engineered RESTful ASP.NET Core 9 Web API with EF Core 9, C# 13, and SQL Server relational persistence.',
+      'Verified core business logic and endpoints with 22 passing automated xUnit tests (100%).'
     ],
-    tags: ['ASP.NET MVC 5', 'Entity Framework 6', 'C#', 'SQL Server', 'Bootstrap'],
-    githubUrl: 'https://github.com/Zafff-e/MVC5-CodeFirst-CRUD-WebApp',
+    tags: ['Angular 19', 'ASP.NET Core 9', 'EF Core 9', 'TypeScript 5', 'SQL Server', 'xUnit'],
+    githubUrl: 'https://github.com/Zafff-e/FullStack-Angular-AspNetCore-InventoryManagement',
   },
 ];
 ---
