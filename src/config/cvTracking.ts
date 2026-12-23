@@ -7,6 +7,8 @@ export const cvTrackingConfig = {
   googleSheetWebAppUrl: import.meta.env.PUBLIC_GOOGLE_SHEET_URL || "",
 
   // File paths and download attributes
-  resumeUrl: "/AhmZafirHasan_Resume_Modern.pdf",
-  resumeFileName: "AHM_Zafir_Hasan_Resume.pdf",
+  resumeUrl: "/AHM_Zafir_Hasan_Short_CV.pdf",
+  resumeFileName: "AHM_Zafir_Hasan_Short_CV.pdf",
+  detailedCvUrl: "/AHM_Zafir_Hasan_Detailed_CV.pdf",
+  detailedCvFileName: "AHM_Zafir_Hasan_Detailed_CV.pdf",
 };
